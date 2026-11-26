@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="417" height="194" viewBox="0 0 417 194" role="img" aria-label="chat-demo-cloud — Self-Hosted AI Chat">
+  <title>chat-demo-cloud — Self-Hosted AI Chat</title>
+  <rect x="0.5" y="0.5" width="416" height="193" fill="#FFFFFF"/>
+  <g shape-rendering="crispEdges"><rect x="1" y="1" width="415" height="54" fill="#2370E8"/><path fill="#5393F5" d="M7 1h6v6h-6zM31 1h6v6h-6zM55 1h6v6h-6zM79 1h6v6h-6zM103 1h6v6h-6zM127 1h6v6h-6zM151 1h6v6h-6zM175 1h6v6h-6zM199 1h6v6h-6zM223 1h6v6h-6zM247 1h6v6h-6zM271 1h6v6h-6zM295 1h6v6h-6zM319 1h6v6h-6zM343 1h6v6h-6zM367 1h6v6h-6zM391 1h6v6h-6zM415 1h1v6h-1zM1 7h415v6h-415zM7 13h6v6h-6zM31 13h6v6h-6zM55 13h6v6h-6zM79 13h6v6h-6zM103 13h6v6h-6zM127 13h6v6h-6zM151 13h6v6h-6zM175 13h6v6h-6zM199 13h6v6h-6zM223 13h6v6h-6zM247 13h6v6h-6zM271 13h6v6h-6zM295 13h6v6h-6zM319 13h6v6h-6zM343 13h6v6h-6zM367 13h6v6h-6zM391 13h6v6h-6zM415 13h1v6h-1zM7 19h6v6h-6zM31 19h6v6h-6zM55 19h6v6h-6zM79 19h6v6h-6zM103 19h6v6h-6zM127 19h6v6h-6zM151 19h6v6h-6zM175 19h6v6h-6zM199 19h6v6h-6zM223 19h6v6h-6zM247 19h6v6h-6zM271 19h6v6h-6zM295 19h6v6h-6zM319 19h6v6h-6zM343 19h6v6h-6zM367 19h6v6h-6zM391 19h6v6h-6zM415 19h1v6h-1zM7 25h6v6h-6zM31 25h6v6h-6zM55 25h6v6h-6zM79 25h6v6h-6zM103 25h6v6h-6zM127 25h6v6h-6zM151 25h6v6h-6zM175 25h6v6h-6zM199 25h6v6h-6zM223 25h6v6h-6zM247 25h6v6h-6zM271 25h6v6h-6zM295 25h6v6h-6zM319 25h6v6h-6zM343 25h6v6h-6zM367 25h6v6h-6zM391 25h6v6h-6zM415 25h1v6h-1zM1 31h415v6h-415zM7 37h6v6h-6zM31 37h6v6h-6zM55 37h6v6h-6zM79 37h6v6h-6zM103 37h6v6h-6zM127 37h6v6h-6zM151 37h6v6h-6zM175 37h6v6h-6zM199 37h6v6h-6zM223 37h6v6h-6zM247 37h6v6h-6zM271 37h6v6h-6zM295 37h6v6h-6zM319 37h6v6h-6zM343 37h6v6h-6zM367 37h6v6h-6zM391 37h6v6h-6zM415 37h1v6h-1zM7 43h6v6h-6zM31 43h6v6h-6zM55 43h6v6h-6zM79 43h6v6h-6zM103 43h6v6h-6zM127 43h6v6h-6zM151 43h6v6h-6zM175 43h6v6h-6zM199 43h6v6h-6zM223 43h6v6h-6zM247 43h6v6h-6zM271 43h6v6h-6zM295 43h6v6h-6zM319 43h6v6h-6zM343 43h6v6h-6zM367 43h6v6h-6zM391 43h6v6h-6zM415 43h1v6h-1zM7 49h6v6h-6zM31 49h6v6h-6zM55 49h6v6h-6zM79 49h6v6h-6zM103 49h6v6h-6zM127 49h6v6h-6zM151 49h6v6h-6zM175 49h6v6h-6zM199 49h6v6h-6zM223 49h6v6h-6zM247 49h6v6h-6zM271 49h6v6h-6zM295 49h6v6h-6zM319 49h6v6h-6zM343 49h6v6h-6zM367 49h6v6h-6zM391 49h6v6h-6zM415 49h1v6h-1z"/></g>
+  <line x1="0.5" y1="54.5" x2="416.5" y2="54.5" stroke="#0A0A0A" stroke-width="1"/>
+  <line x1="18" y1="154.5" x2="399" y2="154.5" stroke="#D4D4D8" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="416" height="193" fill="none" stroke="#0A0A0A" stroke-width="1"/>
+
+  <!-- Top Left Index Pill on Weave Band -->
+  <rect x="16" y="16" width="154" height="22" fill="#0A0A0A"/>
+  <text x="24" y="30.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="600" fill="#FFFFFF">(01) Self-Hosted AI Chat</text>
+
+  <!-- Top Right Framed 16x16 Bauhaus Pixel Emblem -->
+  <rect x="361" y="5" width="44" height="44" fill="#0A0A0A"/>
+  <g shape-rendering="crispEdges"><path fill="#5393F5" d="M375.5 9.5h15v2.5h-15zM370.5 12h25v2.5h-25zM368 14.5h10v2.5h-10zM388 14.5h10v2.5h-10zM365.5 17h10v2.5h-10zM390.5 17h10v2.5h-10zM365.5 19.5h5v2.5h-5zM395.5 19.5h5v2.5h-5zM365.5 22h10v2.5h-10zM390.5 22h10v2.5h-10zM368 24.5h10v2.5h-10zM388 24.5h10v2.5h-10zM373 27h22.5v2.5h-22.5zM378 29.5h5v2.5h-5zM370.5 42h5v2.5h-5z"/><path fill="#FFFFFF" d="M378 14.5h10v2.5h-10zM375.5 17h15v2.5h-15zM370.5 19.5h5v2.5h-5zM378 19.5h5v2.5h-5zM385.5 19.5h5v2.5h-5zM393 19.5h2.5v2.5h-2.5zM375.5 22h15v2.5h-15zM378 24.5h10v2.5h-10zM368 32h30v2.5h-30zM368 34.5h2.5v2.5h-2.5zM375.5 34.5h20v2.5h-20zM368 39.5h30v2.5h-30zM368 42h2.5v2.5h-2.5zM375.5 42h20v2.5h-20z"/><path fill="#38BDF8" d="M375.5 19.5h2.5v2.5h-2.5zM383 19.5h2.5v2.5h-2.5zM390.5 19.5h2.5v2.5h-2.5zM370.5 34.5h5v2.5h-5z"/></g>
+
+  <!-- Project Title & Crisp Two-Line Copy -->
+  <text x="18" y="84" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="20" font-weight="800" letter-spacing="-0.4" fill="#0A0A0A">chat-demo-cloud</text>
+  <text x="399" y="82" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="600" fill="#3F3F46">wshwzn/chat-demo-cloud &#8599;</text>
+
+  <text x="18" y="110" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="12.5" fill="#3F3F46">Self-hosted DeepSeek chat-demo with Spring Boot + MySQL</text>
+  <text x="18" y="129" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="12.5" fill="#3F3F46">cloud sync, attachment API, full-text search &amp; Android APK.</text>
+
+  <!-- Bottom Spec Strip -->
+  <rect x="18" y="169" width="6" height="6" fill="#2370E8" stroke="#0A0A0A" stroke-width="0.6" shape-rendering="crispEdges"/>
+  <text x="31" y="176" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#71717A">TypeScript · React 18 · Spring Boot · MySQL · 1 ★</text>
+  <text x="399" y="176" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="12" font-weight="700" fill="#0A0A0A">&#8594;</text>
+</svg>
